@@ -48,5 +48,6 @@ from the saved list.
 **What I would do next.** Give each student their own list. There are no accounts
 yet, so everyone using the same server shares one. After that, I would show
 "no longer available" for a saved job that was taken down, instead of hiding it.
+use a db instead of a json file if we had to ship it further
 
 **Tools used.** Opencode, Claude. I wrote the entire architecture and verified the API contracts and made the AI write falining tests first then tools wrote the apis for the sanem
